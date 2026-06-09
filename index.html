@@ -1,0 +1,402 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elevate - IELTS Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    <nav>
+        <div class="logo">Elevate</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#analytics">Analytics</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="profile.html">Profile</a></li>
+        </ul>
+    </nav> <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h1>Elevate Your IELTS Journey</h1>
+            <p> Improve your English with AI tools, mock tests and analytics. </p>
+            <div class="hero-buttons">
+                <button class="btn primary">Start Learning</button>
+                <button class="btn secondary" id="featuresBtn">Explore Features</button>
+            </div>
+
+        </div> <!-- закрываем hero-text -->
+
+        <div class="hero-card">
+            <h2>AI Score Analytics</h2>
+
+            <div class="score-box">
+                <h3>Writing Score</h3>
+                <p>Band 7.5</p>
+            </div>
+
+            <div class="score-box">
+                <h3>Speaking Score</h3>
+                <p>Band 8.0</p>
+            </div>
+
+            <div class="score-box">
+                <h3>Vocabulary Level</h3>
+                <p>Advanced</p>
+            </div>
+        </div>
+
+    </section>
+    <section id="features" class="features">
+
+        <div class="feature-card">
+            <span>🤖</span>
+            <h3>AI Writing Checker</h3>
+            <p>Instant essay correction with detailed feedback.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>🎤</span>
+            <h3>Speaking Simulator</h3>
+            <p>Practice IELTS speaking with AI examiner.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>📊</span>
+            <h3>Score Analytics</h3>
+            <p>Track your progress and band score growth.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>📚</span>
+            <h3>Vocabulary Builder</h3>
+            <p>Learn advanced academic vocabulary daily.</p>
+        </div>
+
+    </section>
+    </section> <!-- MENU -->
+    <section class="menu">
+        <a href="writing.html" class="card">
+            <h3>AI Writing Checker</h3>
+            <p>Instant essay correction with AI feedback</p>
+        </a>
+
+        <a href="speaking.html" class="card">
+            <h3>Speaking Simulator</h3>
+            <p>Practice IELTS speaking</p>
+        </a>
+
+        <a href="tests.html" class="card">
+            <h3>Mock Tests</h3>
+            <p>Full IELTS simulations</p>
+        </a>
+
+        <a href="progress.html" class="card">
+            <h3>Progress Tracking</h3>
+            <p>Track your progress</p>
+        </a>
+
+    </section>
+
+    <!-- STATS -->
+
+    <section class="stats">
+
+        <div class="stat">
+            <h1>15K+</h1>
+            <p>Students</p>
+        </div>
+
+        <div class="stat">
+            <h1>94%</h1>
+            <p>Score Improvement</p>
+        </div>
+
+        <div class="stat">
+            <h1>4.9★</h1>
+            <p>Platform Rating</p>
+        </div>
+
+    </section>
+
+    <section class="team-section">
+
+
+        <h2>Meet Our Team</h2>
+
+        <div id="current-mentor" class="current-mentor-card">
+            🎓 No mentor selected
+        </div>
+
+        <p class="subtitle">
+            Professionals helping students achieve high IELTS scores 🚀
+        </p>
+
+        <div class="team-container">
+
+            <div class="team-card">
+
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500" alt="James Wilson">
+
+                <div class="mentor-badge">
+                    TOP MENTOR
+                </div>
+
+                <h3>James Wilson</h3>
+
+                <span>Founder & IELTS Mentor</span>
+
+                <div class="mentor-rating">
+                    ⭐ 4.9 Rating
+                </div>
+
+
+                <div class="mentor-details">
+
+                    <div class="detail-item">
+                        🎓 IELTS Band: <strong>8.5</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        👥 Students: <strong>2000+</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        📚 Lessons: <strong>5000+</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        🌍 Country: <strong>Kazakhstan</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        🏆 Success Rate: <strong>96%</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="team-info">
+
+                    <div class="info-box">
+                        <h4>Experience</h4>
+                        <p>5 Years</p>
+                    </div>
+
+                    <div class="info-box">
+                        <h4>Students</h4>
+                        <p>2000+</p>
+                    </div>
+
+                </div>
+
+                <div class="mentor-price">
+                    $15 / lesson
+                </div>
+
+                <button onclick="selectMentor(this)">
+                    Choose Mentor
+                </button>
+
+            </div>
+
+            <div class="team-card">
+
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=500" alt="Sarah Johnson">
+
+                <div class="mentor-badge">
+                    SPEAKING EXPERT
+                </div>
+
+                <h3>Sarah Johnson</h3>
+
+                <span>Speaking Coach</span>
+
+                <div class="mentor-rating">
+                    ⭐ 4.8 Rating
+                </div>
+
+
+                <div class="mentor-details">
+
+                    <div class="detail-item">
+                        🎤 Speaking Band: <strong>8.5</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        👥 Students: <strong>1200+</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        🗣 Speaking Lessons: <strong>3500+</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        🌍 Country: <strong>Canada</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        🏆 Success Rate: <strong>94%</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="team-info">
+
+                    <div class="info-box">
+                        <h4>Band</h4>
+                        <p>8.5</p>
+                    </div>
+
+                    <div class="info-box">
+                        <h4>Students</h4>
+                        <p>1200+</p>
+                    </div>
+
+                </div>
+
+                <div class="mentor-price">
+                    $12 / lesson
+                </div>
+
+                <button onclick="selectMentor(this)">
+                    Choose Mentor
+                </button>
+
+            </div>
+
+            <div class="team-card">
+
+                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500" alt="Michael Brown">
+                <div class="mentor-badge">
+                    WRITING EXPERT
+                </div>
+
+                <h3>Michael Brown</h3>
+
+                <span>Writing Expert</span>
+
+                <div class="mentor-rating">
+                    ⭐ 5.0 Rating
+                </div>
+
+
+                <div class="mentor-details">
+
+                    <div class="detail-item">
+                        ✍ Writing Band: <strong>9.0</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        📄 Essays Checked: <strong>5000+</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        👥 Students: <strong>3000+</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        🌍 Country: <strong>United Kingdom</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        🏆 Success Rate: <strong>98%</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="team-info">
+
+                    <div class="info-box">
+                        <h4>Essays</h4>
+                        <p>5000+</p>
+                    </div>
+
+                    <div class="info-box">
+                        <h4>Score</h4>
+                        <p>9.0</p>
+                    </div>
+
+                </div>
+
+                <div class="mentor-price">
+                    $18 / lesson
+                </div>
+
+                <button onclick="selectMentor(this)">
+                    Choose Mentor
+                </button>
+
+            </div>
+
+        </div>
+
+
+    </section>
+    <section class="profile-section">
+
+        <h2>👤 Your Profile</h2>
+
+        <div class="mentor-card">
+
+            <img id="mentor-photo" src="https://pngimg.com/image/36257=" Mentor">
+
+            <div class="mentor-info">
+
+                <h3 id="mentor-name">
+                    No mentor selected
+                </h3>
+
+                <p id="mentor-role">
+                    Mentor specialization
+                </p>
+
+                <p id="mentor-rating-profile">
+                    ⭐ Rating
+                </p>
+
+                <p id="mentor-price-profile">
+                    $0 / lesson
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- AUTH -->
+
+    <div id="auth">
+
+        <h2>Login / Register</h2>
+
+        <input id="email" type="email" placeholder="Email">
+
+        <input id="password" type="password" placeholder="Password">
+
+        <button onclick="register()">Register</button>
+
+        <button onclick="login()">Login</button>
+
+        <p id="user-info"></p>
+
+    </div>
+
+    <footer id="contact">
+        © 2026 Elevate Platform
+    </footer>
+
+    <script src="main.js"></script>
+    <link rel="stylesheet" href="style.css">
+</body>
+
+</html>
