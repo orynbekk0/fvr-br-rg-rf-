@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Elevate Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="profile-sidebar">
+
+        <h2>👤 Profile</h2>
+
+        <a href="#">⚙ Settings</a>
+        <a href="#" onclick="logout()">🚪 Logout</a>
+
+    </div>
+
+    <div class="profile-content">
+
+        <div class="profile-header">
+
+            <div class="avatar">
+                👤
+            </div>
+
+            <div>
+                <h1 id="username"></h1>
+                <p>IELTS Student</p>
+            </div>
+
+        </div>
+
+        <div class="stats-grid">
+
+            <div class="analytics-card">
+                <h3>Current Band</h3>
+
+                <span class="stat-number">7.0</span>
+
+                <div class="band-progress">
+                    <div class="band-fill"></div>
+                </div>
+
+            </div>
+
+            <div class="analytics-card">
+                <h3>Target Band</h3>
+                <span class="stat-number">8.0</span>
+            </div>
+
+            <div class="analytics-card">
+                <h3>Essays Written</h3>
+                <span class="stat-number" id="essays-count">0</span>
+            </div>
+
+            <div class="analytics-card">
+                <h3>Speaking Tests</h3>
+                <span class="stat-number">5</span>
+            </div>
+
+        </div>
+
+        <div class="analytics-card recent-card">
+
+            <h3>Recent Activity</h3>
+
+            <div class="activity-item">
+                ✅ Registered account
+            </div>
+
+            <div class="activity-item">
+                🎯 Started IELTS preparation
+            </div>
+
+            <div class="activity-item">
+                🤖 Ready for AI analysis
+            </div>
+
+        </div>
+
+        <div class="quick-actions">
+
+            <a href="writing.html" class="action-btn">
+                ✍ Writing Practice
+            </a>
+
+            <a href="speaking.html" class="action-btn">
+                🎤 Speaking Practice
+            </a>
+
+            <a href="tests.html" class="action-btn">
+                📚 Mock Test
+            </a>
+
+            <a href="index.html" class="action-btn">
+                🚀 Home
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

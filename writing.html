@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Writing Checker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">Elevate</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="speaking.html">Speaking</a></li>
+            <li><a href="tests.html">Tests</a></li>
+            <li><a href="progress.html">Progress</a></li>
+        </ul>
+    </nav>
+
+    <section class="writing-page">
+
+        <h1>📝 AI Writing Checker</h1>
+
+        <p class="writing-desc">
+            Improve your IELTS Writing score with AI analysis,
+            vocabulary checking and detailed feedback.
+        </p>
+
+        <div class="analytics-grid">
+
+            <div class="analytics-card">
+                <h3>Target Band</h3>
+                <span>7.0+</span>
+            </div>
+
+            <div class="analytics-card">
+                <h3>Recommended Words</h3>
+                <span>250+</span>
+            </div>
+
+            <div class="analytics-card">
+                <h3>Essay Type</h3>
+                <span>Task 2</span>
+            </div>
+
+            <div class="analytics-card">
+                <h3>Time Limit</h3>
+                <span>40 Min</span>
+            </div>
+
+        </div>
+
+        <div class="feedback-box">
+
+            <h2>📌 IELTS Writing Task</h2>
+
+            <p>
+                Some people believe that technology makes life easier,
+                while others think it creates more problems.
+                Discuss both views and give your opinion.
+            </p>
+
+        </div>
+
+        <div class="timer-box">
+            ⏱ <span id="timer">60:00</span>
+        </div>
+
+        <textarea id="essayInput" placeholder="Write your IELTS essay here..."></textarea>
+
+        <p id="word-counter">
+            Words: 0
+        </p>
+
+        <button onclick="analyzeEssay()">
+            Analyze with AI
+        </button>
+
+        <div id="ai-results" class="hidden">
+
+            <div class="analytics-grid">
+
+                <div class="analytics-card">
+                    <h3>Overall Band</h3>
+                    <span id="overall-band">0</span>
+                </div>
+
+                <div class="analytics-card">
+                    <h3>Grammar</h3>
+                    <span id="grammar-score">0</span>
+                </div>
+
+                <div class="analytics-card">
+                    <h3>Vocabulary</h3>
+                    <span id="vocab-score">0</span>
+                </div>
+
+                <div class="analytics-card">
+                    <h3>Coherence</h3>
+                    <span id="coherence-score">0</span>
+                </div>
+                <div class="analytics-card">
+                    <h3>Level</h3>
+                    <span id="level">-</span>
+                </div>
+
+            </div>
+
+            <div class="feedback-box">
+
+                <h2>✅ Strengths</h2>
+
+                <ul id="strengths">
+                    <li>Good vocabulary range</li>
+                    <li>Clear paragraph structure</li>
+                    <li>Relevant examples used</li>
+                </ul>
+
+            </div>
+
+            <div class="feedback-box">
+
+                <h2>❌ Weaknesses</h2>
+
+                <ul id="weaknesses">
+                    <li>Some grammar mistakes</li>
+                    <li>Conclusion is too short</li>
+                    <li>Need more linking words</li>
+                </ul>
+
+            </div>
+
+            <div class="feedback-box">
+
+                <h2>💡 AI Suggestions</h2>
+
+                <ul id="suggestions">
+                    <li>Use more complex sentences</li>
+                    <li>Avoid repeating basic vocabulary</li>
+                    <li>Add stronger topic sentences</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>

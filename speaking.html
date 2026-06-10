@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speaking Simulator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">Elevate</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="writing.html">Writing</a></li>
+            <li><a href="tests.html">Tests</a></li>
+            <li><a href="progress.html">Progress</a></li>
+        </ul>
+    </nav>
+
+    <section class="speaking-page">
+
+        <h1>🎤 AI Speaking Simulator</h1>
+
+        <p class="speaking-desc">
+            Practice IELTS Speaking with random questions and voice recognition.
+        </p>
+
+        <div class="question-box">
+
+            <h2>Current Question</h2>
+
+            <p id="speaking-question">
+                Describe your hometown.
+            </p>
+
+        </div>
+
+        <div class="speaking-buttons">
+
+            <button onclick="startSpeaking()">
+                🎤 Start Speaking
+            </button>
+
+            <button onclick="nextQuestion()">
+                ➡ Next Question
+            </button>
+
+        </div>
+
+        <div class="speech-box">
+
+            <h2>Your Answer</h2>
+
+            <p id="speech-result">
+                Your answer will appear here...
+            </p>
+
+        </div>
+        <div class="tips-box">
+
+            <h2>💡 IELTS Speaking Tips</h2>
+
+            <ul>
+                <li>Speak confidently and clearly.</li>
+                <li>Use advanced vocabulary.</li>
+                <li>Give detailed answers.</li>
+                <li>Avoid very short responses.</li>
+                <li>Use examples from your experience.</li>
+            </ul>
+
+        </div>
+
+        <div class="sample-box">
+
+            <h2>⭐ Sample Answer</h2>
+
+            <p>
+                My hometown is Atyrau. It is located in western Kazakhstan.
+                I like it because it has friendly people, modern buildings
+                and many opportunities for students.
+            </p>
+
+        </div>
+
+        <div class="speaking-stats">
+
+            <div class="stat-card">
+                <h3>50+</h3>
+                <p>Practice Questions</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>8.0+</h3>
+                <p>Target Band</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>24/7</h3>
+                <p>Practice Access</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>
